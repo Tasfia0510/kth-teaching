@@ -1,4 +1,4 @@
-# ✎﹏﹏﹏﹏ KTH Teaching Materials ✎﹏﹏﹏﹏
+# KTH Teaching Materials ✎﹏﹏﹏﹏
 A collection of programming exercises, notes, code examples and supplementary learning materials from my experience as a Teaching Assistant at KTH Royal Institute of Technology.
 
 This repository contains materials related to courses I have assisted with, organised by course code.
