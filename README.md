@@ -9,4 +9,4 @@ A collection of programming exercises, notes, code examples and supplementary le
 | DD1349 | Project in Introduction to Computer Science | 3.0 |
 
 ### Disclaimer
-This is a personal repository and is not an official KTH repository. The materials are not necessarily complete or representative of the official course content.
+This is a personal repository and is not an official KTH repository. The materials are not necessarily complete or representative of the official course content. Mostly for me to keep things organised. 
